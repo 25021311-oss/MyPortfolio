@@ -242,6 +242,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const defaultPdfs = {
+    'doc-bt1-b1': 'Dự án/Bài tập 1.pdf',
+    'doc-bt2-b2': 'Dự án/Bai_tap_2.pdf',
+    'doc-bt2-b3': 'Dự án/Bai_tap_3.pdf',
+    'doc-bt3-b4': 'Dự án/Bai_Tap_4.pdf',
+    'doc-bt2-b5': 'Dự án/Bai_tap_5.pdf',
+    'doc-bt4-b6': 'Dự án/Bai_tap_6.pdf'
+  };
+
   function updateAllDocButtons() {
     const docBtns = document.querySelectorAll('.card-doc-btn');
     docBtns.forEach(btn => {
@@ -249,11 +258,15 @@ document.addEventListener('DOMContentLoaded', () => {
       getPdfFromDB(id, (file) => {
         const textSpan = btn.querySelector('.doc-btn-text');
         const deleteBtn = btn.nextElementSibling;
-        if (file) {
+        const hasDefault = defaultPdfs[id];
+        
+        if (file || hasDefault) {
           btn.classList.add('has-file');
           if (textSpan) textSpan.textContent = 'Mở Tài Liệu';
-          if (deleteBtn && deleteBtn.classList.contains('card-doc-delete')) {
+          if (file && deleteBtn && deleteBtn.classList.contains('card-doc-delete')) {
             deleteBtn.style.display = 'inline-flex';
+          } else if (deleteBtn && deleteBtn.classList.contains('card-doc-delete')) {
+            deleteBtn.style.display = 'none';
           }
         } else {
           btn.classList.remove('has-file');
@@ -277,6 +290,9 @@ document.addEventListener('DOMContentLoaded', () => {
           // File exists, open it
           const fileURL = URL.createObjectURL(file);
           window.open(fileURL, '_blank');
+        } else if (defaultPdfs[id]) {
+          // Fallback to local default file
+          window.open(defaultPdfs[id], '_blank');
         } else {
           // No file, trigger upload
           activeUploadId = id;
