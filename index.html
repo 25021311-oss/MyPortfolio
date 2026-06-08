@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Trịnh Nam Anh | Portfolio & AI Research</title>
+  <meta name="description" content="Trang giới thiệu cá nhân của Trịnh Nam Anh, sinh viên ngành Công nghệ Kỹ thuật Cơ điện tử, Đại học Công nghệ (UET) - Đại học Quốc gia Hà Nội (VNU). Khát vọng phát triển Trí tuệ Nhân tạo (AI) ứng dụng trong y tế và tự động hóa.">
+  <meta name="keywords" content="Trịnh Nam Anh, UET, VNU, Cơ điện tử, AI, Trí tuệ nhân tạo, Lập trình, AI">
+  <meta name="author" content="Trịnh Nam Anh">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Trịnh Nam Anh | Portfolio & AI Research">
+  <meta property="og:description" content="Khám phá định hướng phát triển và mục tiêu học tập của Trịnh Nam Anh trong lĩnh vực Cơ điện tử và Trí tuệ Nhân tạo.">
+  <meta property="og:type" content="website">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background Glowing Orbs -->
+  <div class="glow-orb glow-orb-1"></div>
+  <div class="glow-orb glow-orb-2"></div>
+
+  <!-- Hero Section Main Wrapper -->
+  <main class="hero-wrapper" id="hero-section">
+    
+    <!-- Background Video component (exactly as requested + styling classes for compatibility) -->
+    <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0" class="absolute-bg-video">
+      <source src="https://res.cloudinary.com/dfonotyfb/video/upload/v1775585556/dds3_1_rqhg7x.mp4" type="video/mp4" />
+    </video>
+    
+    <!-- Dark Vignette Overlay for excellent text contrast -->
+    <div class="cinematic-overlay"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar" id="main-nav">
+      <div class="nav-brand">
+        TNA <span>// CƠ ĐIỆN TỬ & AI</span>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link" id="nav-link-about">Giới Thiệu</a></li>
+          <li><a href="#projects" class="nav-link" id="nav-link-projects">Dự Án</a></li>
+          <li><a href="#summary" class="nav-link" id="nav-link-summary">Tổng Kết</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <div class="hero-content">
+      
+      <!-- Left Column: Branding and Call to Actions -->
+      <section class="hero-left" aria-labelledby="main-heading">
+        <div class="profile-image-container">
+          <img src="avatar.png" alt="Trịnh Nam Anh" class="profile-avatar" />
+        </div>
+        <div class="hero-badge" id="badge-academic">
+          UET - VNU Student
+        </div>
+        <h2 class="hero-title-greeting">Xin chào, tôi là</h2>
+        <h1 class="hero-title-name" id="main-heading">Trịnh Nam Anh</h1>
+        
+        <p class="hero-title-sub" id="hero-subtitle">
+          Sinh viên K70 ngành <span class="highlight">Kỹ thuật Cơ điện tử</span>
+        </p>
+        
+        <div class="cta-group">
+          <button class="btn btn-primary" id="cta-discover">
+            <span>Khám phá thêm</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="button-icon"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </button>
+          <button class="btn btn-secondary" id="cta-contact">
+            <span>Liên hệ</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="button-icon">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </button>
+          <div id="contact-info" class="contact-info" style="display:none; margin-top:0.5rem;">
+  <p>Email: 25021311@vnu.edu.vn</p>
+  <p>Zalo: 0977645046</p>
+</div>
+        </div>
+      </section>
+
+      <!-- Right Column: Interactive Cinematic Glass Console -->
+      <section class="hero-right" aria-label="Thông tin chi tiết">
+        <div class="console-card" id="profile-console">
+          
+          <!-- Decorative Console Header -->
+          <div class="console-header">
+            <div class="console-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="console-title">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+              <span>My Profile</span>
+            </div>
+          </div>
+
+          <!-- Dynamic Navigation Tabs -->
+          <div class="tabs-nav" role="tablist" aria-label="Hồ sơ cá nhân">
+            <button class="tab-btn active" id="tab-btn-intro" role="tab" aria-selected="true" aria-controls="panel-intro">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span>Giới Thiệu</span>
+            </button>
+            <button class="tab-btn" id="tab-btn-direction" role="tab" aria-selected="false" aria-controls="panel-direction">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              <span>Định Hướng</span>
+            </button>
+            <button class="tab-btn" id="tab-btn-goals" role="tab" aria-selected="false" aria-controls="panel-goals">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              <span>Mục Tiêu</span>
+            </button>
+          </div>
+
+          <!-- Console Panels -->
+          <div class="console-body">
+            
+            <!-- Panel 1: Giới Thiệu -->
+            <article class="tab-panel active" id="panel-intro" role="tabpanel" aria-labelledby="tab-btn-intro">
+              <p class="content-paragraph">
+                Tôi là <strong>Trịnh Nam Anh</strong>, sinh viên khóa K70 ngành <strong>Công nghệ Kỹ thuật Cơ điện tử</strong> tại Trường Đại học Công nghệ (UET) - Đại học Quốc gia Hà Nội (VNU).
+              </p>
+              <p class="content-paragraph">
+                Tôi có niềm đam mê rất lớn với thế giới công nghệ, đặc biệt là mảng lập trình. Tôi luôn tìm thấy sự hào hứng trong việc giải quyết các bài toán logic, hay cảm giác vui sướng khi tự tay debug thành công một đoạn code phức tạp. Với tôi, công nghệ giống như những mảnh ghép, và tôi thích việc kiên nhẫn sắp xếp chúng lại để tạo ra các giải pháp thực tế.
+              </p>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <div class="feature-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M9 1v3"/><path d="M15 1v3"/><path d="M9 20v3"/><path d="M15 20v3"/><path d="M20 9h3"/><path d="M20 15h3"/><path d="M1 9h3"/><path d="M1 15h3"/></svg>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Cơ điện tử (Mechatronics)</h4>
+                    <p>Khóa K70 - Đại học Công nghệ (UET), VNU</p>
+                  </div>
+                </li>
+                <li class="feature-item">
+                  <div class="feature-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Đam mê lập trình & Logic</h4>
+                    <p>Giải quyết vấn đề và xây dựng giải pháp thực tế</p>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Panel 2: Định Hướng Phát Triển -->
+            <article class="tab-panel" id="panel-direction" role="tabpanel" aria-labelledby="tab-btn-direction">
+              <p class="content-paragraph">
+                Trong ngắn hạn, tôi mong muốn củng cố thật vững chắc nền tảng khoa học cơ bản. 
+              </p>
+              <p class="content-paragraph">
+                Về dài hạn, định hướng của tôi là nghiên cứu sâu hơn về các công nghệ lõi như <span class="highlight-text-blue">Trí tuệ Nhân tạo (AI)</span> và cách đưa công nghệ này vào thực tiễn. Tôi đặc biệt quan tâm đến việc ứng dụng AI để tạo ra bước đột phá trong các lĩnh vực thiết yếu như <span class="highlight-text-purple">trí tuệ nhân tạo(AI)</span>. Mục tiêu lớn nhất của tôi là được tham gia phát triển những giải pháp công nghệ mang lại giá trị trực tiếp cho cộng đồng.
+              </p>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <div class="feature-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"/></svg>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Nghiên cứu Công nghệ Lõi AI</h4>
+                    <p>Ứng dụng học sâu và các thuật toán nâng cao vào thực tiễn</p>
+                  </div>
+                </li>
+                <li class="feature-item">
+                  <div class="feature-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l1.5-3 2 6 1.5-3h3.1"/></svg>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Trí tuệ nhân tạo (AI)</h4>
+                    <p>Tạo bước đột phá trực tiếp nâng cao sức khỏe cộng đồng</p>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Panel 3: Mục Tiêu Học Tập -->
+            <article class="tab-panel" id="panel-goals" role="tabpanel" aria-labelledby="tab-btn-goals">
+              <p class="content-paragraph">
+                Mục tiêu học tập của tôi là củng cố vững chắc nền tảng khoa học cơ bản và kỹ năng lập trình, tạo bước đệm lý tưởng để tiến sâu vào lĩnh vực <span class="highlight-text-blue">Trí tuệ Nhân tạo</span>. 
+              </p>
+              <p class="content-paragraph">
+                Trong quá trình học, tôi sẽ ưu tiên kết hợp chặt chẽ lý thuyết với các dự án nghiên cứu thực tiễn, hướng tới việc làm chủ công nghệ lõi để giải quyết các bài toán thiết thực của xã hội, tiêu biểu như <span class="highlight-text-purple">AI</span>.
+              </p>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <div class="feature-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/><path d="M21.5 12v6"/></svg>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Song hành Lý thuyết & Thực tiễn</h4>
+                    <p>Xây dựng dự án nghiên cứu thực tế ngay trong quá trình học</p>
+                  </div>
+                </li>
+                <li class="feature-item">
+                  <div class="feature-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c4 0 7-2 7-2s3 2 7 2a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></svg>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Giải pháp AI</h4>
+                    <p>Làm chủ công nghệ lõi giải quyết bài toán cấp thiết xã hội</p>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+
+
+
+  </main>
+
+  <!-- ====================================================== -->
+  <!-- SECTION 2: DỰ ÁN                                       -->
+  <!-- ====================================================== -->
+  <section class="page-section" id="projects" aria-labelledby="projects-heading">
+
+    <!-- Decorative background orbs -->
+    <div class="section-orb section-orb-left"></div>
+    <div class="section-orb section-orb-right"></div>
+
+    <div class="section-container">
+
+      <!-- Section Header -->
+      <div class="section-header reveal-up">
+        <div class="section-tag">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          Dự Án
+        </div>
+        <h2 class="section-title" id="projects-heading">Trang <span class="title-gradient">Dự Án</span></h2>
+        <p class="section-subtitle">Tập hợp và trình bày các bài tập đã hoàn thành, bao gồm:</p>
+      </div>
+
+      <!-- Projects Grid: 2 columns, 6 cards -->
+      <div class="projects-grid projects-grid-2col">
+
+        <!-- Card 1 -->
+        <article class="project-card reveal-up" id="project-bt1-b1" style="--delay: 0.1s">
+          <div class="project-card-glow"></div>
+          <div class="project-header-row">
+            <div class="project-icon-wrap">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M9 1v3"/><path d="M15 1v3"/><path d="M9 20v3"/><path d="M15 20v3"/><path d="M20 9h3"/><path d="M20 15h3"/><path d="M1 9h3"/><path d="M1 15h3"/></svg>
+            </div>
+            <span class="project-status status-active">Bài tập 1</span>
+          </div>
+          <h3 class="project-title">Bài 1: Máy tính và các thiết bị ngoại vi</h3>
+          <div class="card-sections">
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                <span>Mục Tiêu Bài Tập</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Rèn luyện kỹ năng tạo, đổi tên, sao chép, di chuyển, xóa tệp tin và thư mục một cách thành thạo trên hệ điều hành Windows.</p>
+              </div>
+            </div>
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+                <span>Tóm tắt quá trình thực hiện</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Thực hành thiết lập không gian làm việc số thông qua File Explorer. Tiến hành khởi tạo cây thư mục có cấu trúc hệ thống, thực hiện các thao tác chuyên sâu bao gồm tạo mới, đổi tên, sao chép (Copy & Paste), di chuyển dữ liệu (Cut & Paste) với tệp tin mẫu như GhiChuQuanTrong.txt và DiChuyen.txt, quản lý Thùng rác (Recycle Bin) và thực thi lệnh xóa vĩnh viễn dữ liệu một cách an toàn.</p>
+              </div>
+            </div>
+            <div class="card-doc-container">
+              <a href="#" class="card-doc-btn" id="doc-bt1-b1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-view" style="display: none;"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span class="doc-btn-text">Xem Tài Liệu</span>
+              </a>
+              <button class="card-doc-delete" aria-label="Xóa tài liệu" style="display: none;" title="Xóa tài liệu này" data-target="doc-bt1-b1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card reveal-up" id="project-bt2-b2" style="--delay: 0.15s">
+          <div class="project-card-glow"></div>
+          <div class="project-header-row">
+            <div class="project-icon-wrap project-icon-purple">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <span class="project-status status-active">Bài tập 2</span>
+          </div>
+          <h3 class="project-title">Bài 2: Khai thác dữ liệu và thông tin</h3>
+          <div class="card-sections">
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                <span>Mục Tiêu Bài Tập</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Phát triển kỹ năng tìm kiếm và đánh giá thông tin học thuật từ các nguồn đáng tin cậy.</p>
+              </div>
+            </div>
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+                <span>Tóm tắt quá trình thực hiện</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Quá trình thực hiện Bài tập 2 được triển khai một cách hệ thống, bắt đầu từ việc xác định chủ đề nghiên cứu chuyên ngành về ứng dụng AI và Học sâu trong chẩn đoán hình ảnh y tế. Tiếp đó, một chiến lược tìm kiếm quy chuẩn được thực hiện trên các cơ sở dữ liệu lớn như Google Scholar và PubMed nhằm sàng lọc, thu thập đủ 10 tài liệu tham khảo đạt chuẩn thuộc các loại hình bài báo khoa học, sách chuyên khảo và nguồn mở. Từng nguồn tài liệu sau đó được phân tích và đánh giá chuyên sâu dựa trên bộ 5 tiêu chí học thuật gồm tác giả, cơ quan xuất bản, phương pháp luận, lượng trích dẫn và tính cập nhật. Cuối cùng, các dữ liệu được tổng hợp trực quan vào bảng xếp hạng độ tin cậy để định rõ vai trò của từng nguồn trong bài làm, từ đó giúp đúc kết những bài học phương pháp luận cốt lõi về kỹ năng viết prompt hiệu quả để tận dụng tối đa khả năng của các mô hình ngôn ngữ lớn trong học tập.</p>
+              </div>
+            </div>
+            <div class="card-doc-container">
+              <a href="#" class="card-doc-btn" id="doc-bt2-b2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-view" style="display: none;"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span class="doc-btn-text">Xem Tài Liệu</span>
+              </a>
+              <button class="card-doc-delete" aria-label="Xóa tài liệu" style="display: none;" title="Xóa tài liệu này" data-target="doc-bt2-b2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card reveal-up" id="project-bt2-b3" style="--delay: 0.2s">
+          <div class="project-card-glow"></div>
+          <div class="project-header-row">
+            <div class="project-icon-wrap project-icon-orange">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"/></svg>
+            </div>
+            <span class="project-status status-active">Bài tập 2</span>
+          </div>
+          <h3 class="project-title">Bài 3: Tổng quan về trí tuệ nhân tạo</h3>
+          <div class="card-sections">
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                <span>Mục Tiêu Bài Tập</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Phát triển kỹ năng viết prompt hiệu quả để tận dụng tối đa khả năng của các mô hình ngôn ngữ lớn trong học tập.</p>
+              </div>
+            </div>
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+                <span>Tóm tắt quá trình thực hiện</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Để thực hiện, đầu tiên tôi phân tích yêu cầu từ hình ảnh để biên soạn toàn bộ nội dung giải đáp (bao gồm xây dựng các mẫu prompt, so sánh kết quả và đúc kết nguyên tắc).</p>
+              </div>
+            </div>
+            <div class="card-doc-container">
+              <a href="#" class="card-doc-btn" id="doc-bt2-b3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-view" style="display: none;"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span class="doc-btn-text">Xem Tài Liệu</span>
+              </a>
+              <button class="card-doc-delete" aria-label="Xóa tài liệu" style="display: none;" title="Xóa tài liệu này" data-target="doc-bt2-b3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="project-card reveal-up" id="project-bt3-b4" style="--delay: 0.25s">
+          <div class="project-card-glow"></div>
+          <div class="project-header-row">
+            <div class="project-icon-wrap project-icon-green">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <span class="project-status status-active">Bài tập 3</span>
+          </div>
+          <h3 class="project-title">Bài 4: Giao tiếp và hợp tác trong môi trường số</h3>
+          <div class="card-sections">
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                <span>Mục Tiêu Bài Tập</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Trong suốt một tuần triển khai dự án nhỏ "Chiến dịch truyền thông ra mắt sản phẩm Sữa hạt dinh dưỡng GreenNut", tôi đã chủ động thiết lập và sử dụng đồng bộ bốn công cụ hợp tác trực tuyến bao gồm Trello (quản lý dự án), Google Docs (soạn thảo tài liệu), Google Drive (lưu trữ tệp) và Slack (giao tiếp nhóm) nhằm tối ưu hóa hiệu suất làm việc cá nhân và tăng cường khả năng phối hợp đồng đội. Qua quá trình này, tôi đã tự quản lý và hoàn thành 100% các nhiệm vụ được giao đúng hạn trên Trello, trực tiếp đóng góp và hiệu chỉnh hơn 30% nội dung tài liệu chiến lược trên Google Docs, duy trì tương tác hằng ngày với các thành viên qua Slack để giải quyết nhanh các vướng mắc phát sinh, đồng thời tổ chức hệ thống thư mục lưu trữ khoa học trên Google Drive. Trải nghiệm thực tế này không chỉ giúp tôi thành thạo các công cụ số cốt lõi trong kỷ nguyên công nghệ mà còn nâng cao tư duy điều phối, kỹ năng quản lý thời gian và năng lực làm việc nhóm hiệu quả trong môi trường trực tuyến.</p>
+              </div>
+            </div>
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+                <span>Tóm tắt quá trình thực hiện</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Thực hành sử dụng Google Workspace, Microsoft Teams và các nền tảng cộng tác. Hoàn thiện dự án nhóm trực tuyến từ đầu đến cuối.</p>
+              </div>
+            </div>
+            <div class="card-doc-container">
+              <a href="#" class="card-doc-btn" id="doc-bt3-b4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-view" style="display: none;"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span class="doc-btn-text">Xem Tài Liệu</span>
+              </a>
+              <button class="card-doc-delete" aria-label="Xóa tài liệu" style="display: none;" title="Xóa tài liệu này" data-target="doc-bt3-b4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="project-card reveal-up" id="project-bt2-b5" style="--delay: 0.3s">
+          <div class="project-card-glow"></div>
+          <div class="project-header-row">
+            <div class="project-icon-wrap project-icon-purple">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </div>
+            <span class="project-status status-active">Bài tập 2</span>
+          </div>
+          <h3 class="project-title">Bài 5: Sáng tạo nội dung số</h3>
+          <div class="card-sections">
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                <span>Mục Tiêu Bài Tập</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Thành thạo việc sử dụng các công cụ AI tạo sinh để hỗ trợ quá trình sáng tạo nội dung số.</p>
+              </div>
+            </div>
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+                <span>Tóm tắt quá trình thực hiện</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Để hoàn thành bài tập này, một dự án sáng tạo nội dung số toàn diện đã được triển khai với sản phẩm đầu ra là bài viết chuyên sâu kết hợp infographic trực quan hóa về chủ đề "Giải pháp năng lượng xanh cho đô thị thông minh". Quá trình thực hiện được tối ưu hóa bằng việc phối hợp nhịp nhàng 3 nhóm công cụ AI tạo sinh: đầu tiên sử dụng ChatGPT và Google Gemini để cùng nghiên cứu, lên khung cấu trúc và biên tập văn bản sâu sắc; tiếp theo dùng Midjourney để phác thảo các biểu tượng và phong cảnh đô thị sinh thái; cuối cùng tích hợp tất cả tài nguyên vào Canva AI để thiết kế nên sản phẩm infographic hoàn chỉnh. Toàn bộ các câu lệnh (prompts), kết quả so sánh và quy trình hiệu chỉnh, lồng ghép tư duy phản biện của con người đã được ghi nhận chi tiết, qua đó đưa ra những đánh giá khách quan về tiềm năng vượt trội cũng như các giới hạn đạo đức của AI trong kỷ nguyên sáng tạo số.</p>
+              </div>
+            </div>
+            <div class="card-doc-container">
+              <a href="#" class="card-doc-btn" id="doc-bt2-b5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-view" style="display: none;"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span class="doc-btn-text">Xem Tài Liệu</span>
+              </a>
+              <button class="card-doc-delete" aria-label="Xóa tài liệu" style="display: none;" title="Xóa tài liệu này" data-target="doc-bt2-b5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="project-card reveal-up" id="project-bt4-b6" style="--delay: 0.35s">
+          <div class="project-card-glow"></div>
+          <div class="project-header-row">
+            <div class="project-icon-wrap project-icon-orange">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <span class="project-status status-active">Bài tập 4</span>
+          </div>
+          <h3 class="project-title">Bài 6: An toàn và liêm chính học thuật trong môi trường số</h3>
+          <div class="card-sections">
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                <span>Mục Tiêu Bài Tập</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Phát triển kỹ năng nhận diện, tránh đạo văn và sử dụng các công cụ kiểm tra đạo văn trong học thuật.</p>
+              </div>
+            </div>
+            <div class="card-section">
+              <button class="card-section-btn" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+                <span>Tóm tắt quá trình thực hiện</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="card-section-body">
+                <p>Quá trình hoàn thành bài tập được triển khai một cách hệ thống qua 5 bước: Đầu tiên, tôi tiến hành nghiên cứu chính sách học thuật hiện hành tại các trường đại học lớn ở Việt Nam (như ĐHQGHN) để xác định rõ ranh giới pháp lý và quy định về tính minh bạch khi sử dụng công nghệ mới. Tiếp theo, tôi trực tiếp thực hiện một nhiệm vụ học tập (viết bài luận ngắn) có sự phối hợp với AI, ghi lại toàn bộ các câu lệnh điều hướng (prompts), kết quả đầu ra, đồng thời thực hiện bước đối chiếu, biên tập lại dữ liệu để đảm bảo tính chính xác học thuật và thực hiện trích dẫn minh bạch. Từ trải nghiệm thực tế đó, tôi phân tích sâu sắc các khía cạnh đạo đức như ranh giới giữa hỗ trợ và gian lận, quyền sở hữu trí tuệ và những tác động dài hạn đến kỹ năng tư duy phản biện của người học. Dựa trên các nền tảng phân tích này, tôi xây dựng một bộ 6 nguyên tắc cá nhân cốt lõi giúp định hình hành vi ứng dụng công nghệ một cách đúng đắn. Cuối cùng, toàn bộ nội dung được tổng hợp và thiết kế trực quan dưới dạng một mô hình Hướng dẫn (Infographic dạng bảng cấu trúc) phân định rõ hai vùng "Nên làm" và "Không nên làm" nhằm giúp người đọc dễ dàng ghi nhớ và áp dụng AI có trách nhiệm.</p>
+              </div>
+            </div>
+
+            <div class="card-doc-container">
+              <a href="#" class="card-doc-btn" id="doc-bt4-b6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-view" style="display: none;"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span class="doc-btn-text">Xem Tài Liệu</span>
+              </a>
+              <button class="card-doc-delete" aria-label="Xóa tài liệu" style="display: none;" title="Xóa tài liệu này" data-target="doc-bt4-b6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Note / Hướng dẫn -->
+
+      <!-- Navigate to summary -->
+      <div class="section-nav-down reveal-up">
+        <a href="#summary" class="scroll-indicator" id="btn-scroll-to-summary">
+          <span>Xem tổng kết</span>
+          <div class="scroll-line"></div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================== -->
+  <section class="page-section summary-section" id="summary">
+
+    <div class="section-orb section-orb-center"></div>
+
+    <div class="section-container">
+
+      <!-- Section Header -->
+      <div class="section-header reveal-up">
+        <div class="section-tag">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Tổng Kết
+        </div>
+        <h2 class="section-title" id="summary-heading"><span class="title-gradient">Tổng Kết</span></h2>
+      </div>
+
+      <!-- Summary Glass Card -->
+      <div class="summary-glass-card reveal-up" style="--delay: 0.1s">
+        <p>Hành trình xây dựng và hoàn thiện dự án Portfolio này là một trải nghiệm vô cùng quý giá, mang lại cho tôi nhiều cung bậc cảm xúc khác nhau. Từ những ngày đầu tiên lên ý tưởng với không ít sự bỡ ngỡ, loay hoay tìm định hướng, cho đến những đêm thức muộn để trau chuốt từng chi tiết, tôi đã học được cách kiên nhẫn và nghiêm túc hơn với sản phẩm của chính mình. Nhìn lại toàn bộ quá trình, tôi cảm thấy tự hào vì bản thân đã không bỏ cuộc, đồng thời nhận ra rằng Portfolio không chỉ là một tập hồ sơ năng lực khô khan, mà nó chính là tấm gương phản chiếu sự trưởng thành, tâm huyết và dấu ấn cá nhân rõ nét của tôi trong suốt thời gian qua.</p>
+        <p>Qua dự án này, tôi đã gặt hái được rất nhiều kiến thức chuyên môn bổ ích và rèn luyện được những kỹ năng thực tế quan trọng. Bên cạnh việc củng cố tư duy thiết kế, cách sắp xếp bố cục và lựa chọn màu sắc sao cho hài hòa, tôi còn nâng cao khả năng quản lý thời gian và tư duy logic khi hệ thống hóa các sản phẩm của mình một cách khoa học. Đặc biệt, kỹ năng truyền tải thông điệp bằng hình ảnh và ngôn từ của tôi đã tiến bộ rõ rệt; tôi đã biết cách chắt lọc thông tin, nhấn mạnh vào những giá trị cốt lõi để người xem có thể dễ dàng thấu hiểu năng lực cũng như cá tính sáng tạo của mình.</p>
+        <p>Điều tôi cảm thấy tâm đắc nhất trong Portfolio này chính là việc tạo ra được một phong cách cá nhân đồng nhất, chuyên nghiệp nhưng vẫn giữ được nét độc đáo riêng không bị trộn lẫn. Tuy nhiên, để đạt được kết quả đó, tôi đã phải đối mặt với không ít thách thức lớn, đặc biệt là giai đoạn chọn lọc sản phẩm tiêu biểu và việc giải quyết các sự cố kỹ thuật phát sinh ngoài ý muốn. Việc phải cân nhắc bỏ đi những chi tiết mình yêu thích để đổi lấy một tổng thể tối giản, tinh tế thực sự là một bài toán khó. Vượt qua những áp lực và rào cản đó, tôi nhận ra mỗi khó khăn đều là một bài học đắt giá, giúp tôi rèn luyện bản lĩnh và ngày càng hoàn thiện bản thân hơn.</p>
+      </div>
+
+      <!-- Final CTA -->
+      <div class="cta-final reveal-up" id="final-cta">
+        <div class="cta-final-card">
+          <h3 class="cta-final-title">Hãy cùng nhau tạo ra điều gì đó <span class="title-gradient">ý nghĩa</span>!</h3>
+          <p class="cta-final-sub">Nếu bạn có dự án thú vị hoặc muốn trao đổi về công nghệ, tôi rất mong được kết nối.</p>
+          <a href="mailto:25021311@vnu.edu.vn" class="btn btn-primary" id="btn-contact-final">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>Liên hệ ngay</span>
+          </a>
+          <a href="#hero-section" class="btn btn-secondary" id="btn-back-top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+            <span>Về đầu trang</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>Trịnh Nam Anh | MSV: 250213211</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Logic Script -->
+  <script src="index.js"></script>
+  <input type="file" id="global-pdf-upload" accept="application/pdf" style="display: none;">
+</body>
+</html>
